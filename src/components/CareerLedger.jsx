@@ -1,11 +1,18 @@
 const CareerLedger = () => {
   const careerData = [
     {
-      period: "July 2026 — Now",
+      period: "Dec 2026 — Now",
+      role: "Software Engineer",
+      company: "Nucleus AI Automations",
+      description:
+        "Managing the development of the company's projects, covering both client work and internal products. My role spans planning and building features, coordinating development, and seeing each project through from initial requirements to delivery.",
+    },
+    {
+      period: "July 2026 — Sept 2026",
       role: "Frontend Devloper & UI/UX Designer",
       company: "Tirahut Tech",
       description:
-        "After successfully completing my internship, I am now working full-time as a UI/UX Associate & Frontend Developer at Tirahut Tech. My role focuses on designing and developing company projects by creating intuitive user experiences and building responsive frontend solutions that balance visual appeal, usability, and business goals.",
+        "After successfully completing my internship, I worked full-time as a UI/UX Associate & Frontend Developer at Tirahut Tech. My role focused on designing and developing company projects by creating intuitive user experiences and building responsive frontend solutions that balance visual appeal, usability, and business goals.",
     },
     {
       period: "Jun 2026 - July 2026 ",

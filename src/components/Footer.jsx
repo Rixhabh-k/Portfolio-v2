@@ -1,3 +1,5 @@
+import { RiGithubLine, RiInstagramLine, RiLinkedinBoxLine } from "react-icons/ri";
+
 const Footer = () => {
   return (
     <footer className="site-footer">
@@ -51,6 +53,13 @@ const Footer = () => {
 
 
         <div className="footer-stamp">
+          {/* Roughens the stamp's edges so it reads as worn ink */}
+          <svg width="0" height="0" aria-hidden="true">
+            <filter id="footer-stamp-ink" x="-5%" y="-15%" width="110%" height="130%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="4" result="noise" />
+              <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+          </svg>
           <span>CASE CLOSED</span>
         </div>
 
@@ -65,15 +74,15 @@ const Footer = () => {
           <div className="footer-socials">
 
             <a href="https://github.com/Rixhabh-k" aria-label="GitHub">
-              GH
+              <RiGithubLine aria-hidden="true" />
             </a>
 
             <a href="https://www.linkedin.com/in/rishabh-kharwar-dev/" aria-label="LinkedIn">
-              in
+              <RiLinkedinBoxLine aria-hidden="true" />
             </a>
 
             <a href="https://instagram.com/rixhabh.json" target="_blank" rel="noreferrer" aria-label="Instagram">
-              ◎
+              <RiInstagramLine aria-hidden="true" />
             </a>
 
           </div>
